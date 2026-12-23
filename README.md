@@ -8,6 +8,7 @@
   <a href="#contact"><img src="https://raw.githubusercontent.com/ziqingyingyue-bot/ziqingyingyue-bot/main/assets/pill-contact.svg" width="172" height="52" alt="與我聯絡"></a>
 </p>
 
+<!-- PROJECTS:START -->
 <a id="projects"></a>
 <h2 align="center">專案</h2>
 <p align="center">從深海出發的兩個作品。</p>
@@ -26,6 +27,7 @@
 </td>
 </tr>
 </table>
+<!-- PROJECTS:END -->
 
 <br>
 

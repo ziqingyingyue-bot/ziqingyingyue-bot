@@ -1,0 +1,17 @@
+{
+  "name": "ziqingyingyue-bot-profile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "洛影淵的 GitHub Profile：深海底色 SVG 卡片與專案自動同步",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "sync": "node scripts/sync-projects.mjs",
+    "test": "node scripts/test-sync.mjs"
+  },
+  "dependencies": {
+    "opencc-js": "1.4.2"
+  }
+}

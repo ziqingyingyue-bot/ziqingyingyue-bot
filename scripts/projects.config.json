@@ -1,0 +1,19 @@
+{
+  "owner": "ziqingyingyue-bot",
+  "exclude": ["ziqingyingyue-bot", ".github"],
+  "includeForks": false,
+  "pinned": [
+    {
+      "repo": "shuzi-lingban",
+      "asset": "assets/project-shuzi-lingban.svg",
+      "title": "數字靈伴",
+      "alt": "數字靈伴｜shuzi-lingban。不只回覆訊息，而是學著在對話裡好好存在。本地部署、以較高擬人度為目標的 QQ AI 陪伴與群聊互動專案。技術棧：Node.js ≥22.13、ESM、@modelcontextprotocol/sdk、@snowluma/sdk、DeepSeek Harness、OneBot v11、zod、js-yaml。狀態：v0.2.2-rc1。許可：PolyForm Noncommercial 1.0.0（僅限非商業）。"
+    },
+    {
+      "repo": "whale-music-desktop",
+      "asset": "assets/project-whale-music-desktop.svg",
+      "title": "鯨魚音樂 · 桌面版",
+      "alt": "鯨魚音樂 · 桌面版｜whale-music-desktop。把 Android 版鯨魚音樂，完整移植到 Windows 桌面。技術棧：Electron、Node.js、hls.js、Web Audio API、AudioWorklet、PowerShell + WPF、OpenAI-compatible API。狀態：主線 v2.1.0，最新 Release v1.2.0。許可：PolyForm Noncommercial 1.0.0（僅限非商業）。"
+    }
+  ]
+}
