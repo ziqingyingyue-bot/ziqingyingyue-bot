@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="660" height="1087" viewBox="0 0 660 1087" role="img" aria-labelledby="projectTitle projectDesc">
 <title id="projectTitle">dsh-kali｜專案 05</title>
-<desc id="projectDesc">dsh-kali｜dsh-kali。dsh-kali — 把 DeepSeek Harness 搬到 Kali Linux 的移植包：Electron 桌面殼、CLI/Web、MCP 文獻與 QQ 橋接、Cordis 外掛。技術棧：JavaScript、Cordis、DeepSeek Harness、DSH、Electron、Kali Linux、Linux、MCP。狀態：公開原始碼。許可：其他許可（詳見倉庫）。</desc>
+<desc id="projectDesc">dsh-kali｜dsh-kali。dsh-kali — 把 DeepSeek Harness 搬到 Kali Linux 的移植包：Electron 桌面殼、CLI/Web、MCP 文獻與 QQ 橋接、Cordis 外掛。技術棧：JavaScript、Cordis、DeepSeek Harness、DSH、Electron、Kali Linux、Linux、MCP。狀態：公開原始碼。許可：PolyForm Noncommercial 1.0.0（僅限非商業）。</desc>
 <defs>
   <linearGradient id="cardBg" x1="0" y1="0" x2="660" y2="1087" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0F1F38"/><stop offset="1" stop-color="#0C192D"/></linearGradient>
   <radialGradient id="topGlow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#2563EB" stop-opacity=".38"/><stop offset="1" stop-color="#2563EB" stop-opacity="0"/></radialGradient>
@@ -52,7 +52,7 @@
   <rect x="44" y="843" width="572" height="102" rx="19" fill="#0A172B" stroke="#1E3A5F" stroke-width="1.2" stroke-opacity=".92"/>
   <circle cx="68" cy="878" r="5" fill="#60A5FA"/>
   <text x="84" y="886" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei','Heiti TC',sans-serif" font-size="23" font-weight="500" fill="#93C5FD">公開原始碼</text>
-  <text x="66" y="921" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei','Heiti TC',sans-serif" font-size="22" font-weight="500" fill="#C9D8F0">其他許可（詳見倉庫）</text>
+  <text x="66" y="921" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei','Heiti TC',sans-serif" font-size="22" font-weight="500" fill="#C9D8F0">PolyForm Noncommercial 1.0.0（僅限非商業）</text>
 
   <text x="44" y="999" font-family="'JetBrains Mono','Cascadia Mono','SFMono-Regular','Consolas',monospace" font-size="22" fill="#4F8CFF">→</text>
   <text x="76" y="998" font-family="'JetBrains Mono','Cascadia Mono','SFMono-Regular','Consolas',monospace" font-size="18.5" font-weight="500" letter-spacing=".02" fill="#93C5FD">github.com/ziqingyingyue-bot/dsh-kali</text>

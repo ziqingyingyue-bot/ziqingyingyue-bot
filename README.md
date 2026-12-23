@@ -42,7 +42,7 @@
 <td width="25%"></td>
 <td width="50%" align="center" valign="top">
   <a href="https://github.com/ziqingyingyue-bot/dsh-kali">
-    <img src="https://raw.githubusercontent.com/ziqingyingyue-bot/ziqingyingyue-bot/main/assets/auto/project-dsh-kali.svg" width="100%" alt="dsh-kali｜dsh-kali。dsh-kali — 把 DeepSeek Harness 搬到 Kali Linux 的移植包：Electron 桌面殼、CLI/Web、MCP 文獻與 QQ 橋接、Cordis 外掛。技術棧：JavaScript、Cordis、DeepSeek Harness、DSH、Electron、Kali Linux、Linux、MCP。狀態：公開原始碼。許可：其他許可（詳見倉庫）。">
+    <img src="https://raw.githubusercontent.com/ziqingyingyue-bot/ziqingyingyue-bot/main/assets/auto/project-dsh-kali.svg" width="100%" alt="dsh-kali｜dsh-kali。dsh-kali — 把 DeepSeek Harness 搬到 Kali Linux 的移植包：Electron 桌面殼、CLI/Web、MCP 文獻與 QQ 橋接、Cordis 外掛。技術棧：JavaScript、Cordis、DeepSeek Harness、DSH、Electron、Kali Linux、Linux、MCP。狀態：公開原始碼。許可：PolyForm Noncommercial 1.0.0（僅限非商業）。">
   </a>
 </td>
 <td width="25%"></td>

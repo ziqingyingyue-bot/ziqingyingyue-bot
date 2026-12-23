@@ -289,6 +289,12 @@ async function buildAutoProject(repo) {
   const tagline = normalizeDescription(repo);
   const tags = deriveTags(repo);
   const license = licenseInfo(repo);
+  const licenseOverride = config.licenseOverrides && config.licenseOverrides[repo.name];
+  if (typeof licenseOverride === 'string' && licenseOverride.trim()) {
+    license.display = licenseOverride.trim();
+    license.alt = licenseOverride.trim();
+    license.missing = false;
+  }
   const url = repo.html_url || `https://github.com/${OWNER}/${repo.name}`;
   const safeName = repo.name.replace(/[^A-Za-z0-9._-]/g, '-');
   const asset = `assets/auto/project-${safeName}.svg`;

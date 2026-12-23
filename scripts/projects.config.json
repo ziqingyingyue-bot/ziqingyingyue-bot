@@ -15,5 +15,8 @@
       "title": "鯨魚音樂 · 桌面版",
       "alt": "鯨魚音樂 · 桌面版｜whale-music-desktop。把 Android 版鯨魚音樂，完整移植到 Windows 桌面。技術棧：Electron、Node.js、hls.js、Web Audio API、AudioWorklet、PowerShell + WPF、OpenAI-compatible API。狀態：主線 v2.1.0，最新 Release v1.2.0。許可：PolyForm Noncommercial 1.0.0（僅限非商業）。"
     }
-  ]
+  ],
+  "licenseOverrides": {
+    "dsh-kali": "PolyForm Noncommercial 1.0.0（僅限非商業）"
+  }
 }
