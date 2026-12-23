@@ -11,7 +11,7 @@
 <!-- PROJECTS:START -->
 <a id="projects"></a>
 <h2 align="center">專案</h2>
-<p align="center">從深海出發的六個作品。</p>
+<p align="center">從深海出發的五個作品。</p>
 
 <table align="center" width="100%">
 <tr>
@@ -29,26 +29,23 @@
 <tr>
 <td width="50%" align="center" valign="top">
   <a href="https://github.com/ziqingyingyue-bot/mmd-player-web">
-    <img src="https://raw.githubusercontent.com/ziqingyingyue-bot/ziqingyingyue-bot/main/assets/auto/project-mmd-player-web.svg" width="100%" alt="three.js MMD 播放器（網頁版）｜mmd-player-web。three.js MMD 播放器（網頁版）— 自寫 PMX 解析、SDEF 蒙皮、VMD 貝茲曲線與變形控制器，在瀏覽器播放模型、動作與音訊。技術棧：JavaScript、3D、Browser、MMD、PMX、three.js、VMD、WebGL。狀態：公開原始碼。許可：其他許可（詳見倉庫）。">
+    <img src="https://raw.githubusercontent.com/ziqingyingyue-bot/ziqingyingyue-bot/main/assets/auto/project-mmd-player-web.svg" width="100%" alt="three.js MMD 播放器（網頁版）｜mmd-player-web。three.js MMD 播放器（網頁版）— 自寫 PMX 解析、SDEF 蒙皮、VMD 貝茲曲線與變形控制器，在瀏覽器播放模型、動作與音訊。技術棧：JavaScript、3D、Browser、MMD、PMX、three.js、VMD、WebGL。狀態：公開原始碼。許可：MIT License。">
   </a>
 </td>
 <td width="50%" align="center" valign="top">
   <a href="https://github.com/ziqingyingyue-bot/haut-autologin">
-    <img src="https://raw.githubusercontent.com/ziqingyingyue-bot/ziqingyingyue-bot/main/assets/auto/project-haut-autologin.svg" width="100%" alt="HAUT 校園網自動登入工具｜haut-autologin。HAUT 校園網自動登入工具 — Python 桌面版與核心 CLI，經 Srun Portal 完成認證；憑證僅駐留記憶體或 Windows DPAPI 加密儲存。技術棧：Python、Auto Login、Campus Network、Desktop App、HAUT、Srun Portal、Tkinter、Windows。狀態：公開原始碼。許可：其他許可（詳見倉庫）。">
+    <img src="https://raw.githubusercontent.com/ziqingyingyue-bot/ziqingyingyue-bot/main/assets/auto/project-haut-autologin.svg" width="100%" alt="HAUT 校園網自動登入工具｜haut-autologin。HAUT 校園網自動登入工具 — Python 桌面版與核心 CLI，經 Srun Portal 完成認證；憑證僅駐留記憶體或 Windows DPAPI 加密儲存。技術棧：Python、Auto Login、Campus Network、Desktop App、HAUT、Srun Portal、Tkinter、Windows。狀態：公開原始碼。許可：MIT License。">
   </a>
 </td>
 </tr>
 <tr>
+<td width="25%"></td>
 <td width="50%" align="center" valign="top">
   <a href="https://github.com/ziqingyingyue-bot/dsh-kali">
     <img src="https://raw.githubusercontent.com/ziqingyingyue-bot/ziqingyingyue-bot/main/assets/auto/project-dsh-kali.svg" width="100%" alt="dsh-kali｜dsh-kali。dsh-kali — 把 DeepSeek Harness 搬到 Kali Linux 的移植包：Electron 桌面殼、CLI/Web、MCP 文獻與 QQ 橋接、Cordis 外掛。技術棧：JavaScript、Cordis、DeepSeek Harness、DSH、Electron、Kali Linux、Linux、MCP。狀態：公開原始碼。許可：其他許可（詳見倉庫）。">
   </a>
 </td>
-<td width="50%" align="center" valign="top">
-  <a href="https://github.com/ziqingyingyue-bot/zhixing-banxue">
-    <img src="https://raw.githubusercontent.com/ziqingyingyue-bot/ziqingyingyue-bot/main/assets/auto/project-zhixing-banxue.svg" width="100%" alt="行知伴學｜zhixing-banxue。行知伴學 — 面向學習場景的微信小程式與 Node.js 全棧後端，包含 AI 答疑、錯題整理、書庫、同步邀請與本地 Mock 支付。技術棧：JavaScript、AI、Education、Express、Full Stack、MySQL、Node.js、WeChat Mini Program。狀態：公開原始碼。許可：其他許可（詳見倉庫）。">
-  </a>
-</td>
+<td width="25%"></td>
 </tr>
 </table>
 <!-- PROJECTS:END -->
