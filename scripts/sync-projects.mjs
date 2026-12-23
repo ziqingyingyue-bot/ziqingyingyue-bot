@@ -191,6 +191,7 @@ const TOPIC_LABELS = new Map(Object.entries({
   haut: 'HAUT', autologin: 'Auto Login', tkinter: 'Tkinter', 'campus-network': 'Campus Network',
   'wechat-miniprogram': 'WeChat Mini Program', 'wechat-pay': 'WeChat Pay', dsh: 'DSH', cordis: 'Cordis',
   'ai-tutor': 'AI Tutor', 'closed-source': 'Closed Source', showcase: 'Showcase',
+  'open-source': 'Open Source', noncommercial: 'Noncommercial',
 }));
 
 const LANGUAGE_LABELS = new Map(Object.entries({

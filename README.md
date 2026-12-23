@@ -29,12 +29,12 @@
 <tr>
 <td width="50%" align="center" valign="top">
   <a href="https://github.com/ziqingyingyue-bot/mmd-player-web">
-    <img src="https://raw.githubusercontent.com/ziqingyingyue-bot/ziqingyingyue-bot/main/assets/auto/project-mmd-player-web.svg" width="100%" alt="three.js MMD 播放器（網頁版）｜mmd-player-web。three.js MMD 播放器（網頁版）— 自寫 PMX 解析、SDEF 蒙皮、VMD 貝茲曲線與變形控制器，在瀏覽器播放模型、動作與音訊。技術棧：JavaScript、3D、Browser、MMD、PMX、three.js、VMD、WebGL。狀態：公開原始碼。許可：MIT License。">
+    <img src="https://raw.githubusercontent.com/ziqingyingyue-bot/ziqingyingyue-bot/main/assets/auto/project-mmd-player-web.svg" width="100%" alt="three.js MMD 播放器（網頁版）｜mmd-player-web。three.js MMD 播放器（網頁版）— 自寫 PMX 解析、SDEF 蒙皮、VMD 貝茲曲線與變形控制器，在瀏覽器播放模型、動作與音訊。技術棧：JavaScript、3D、Browser、MMD、PMX、three.js、VMD、WebGL。狀態：公開原始碼。許可：PolyForm Noncommercial 1.0.0（僅限非商業）。">
   </a>
 </td>
 <td width="50%" align="center" valign="top">
   <a href="https://github.com/ziqingyingyue-bot/haut-autologin">
-    <img src="https://raw.githubusercontent.com/ziqingyingyue-bot/ziqingyingyue-bot/main/assets/auto/project-haut-autologin.svg" width="100%" alt="HAUT 校園網自動登入工具｜haut-autologin。HAUT 校園網自動登入工具 — Python 桌面版與核心 CLI，經 Srun Portal 完成認證；憑證僅駐留記憶體或 Windows DPAPI 加密儲存。技術棧：Python、Auto Login、Campus Network、Desktop App、HAUT、Srun Portal、Tkinter、Windows。狀態：公開原始碼。許可：MIT License。">
+    <img src="https://raw.githubusercontent.com/ziqingyingyue-bot/ziqingyingyue-bot/main/assets/auto/project-haut-autologin.svg" width="100%" alt="HAUT 校園網自動登入工具｜haut-autologin。HAUT 校園網自動登入工具 — Python 桌面版與核心 CLI，經 Srun Portal 完成認證；憑證僅駐留記憶體或 Windows DPAPI 加密儲存。技術棧：Python、Auto Login、Campus Network、Desktop App、HAUT、Srun Portal、Tkinter、Windows。狀態：公開原始碼。許可：PolyForm Noncommercial 1.0.0（僅限非商業）。">
   </a>
 </td>
 </tr>
@@ -46,7 +46,7 @@
 </td>
 <td width="50%" align="center" valign="top">
   <a href="https://github.com/ziqingyingyue-bot/zhixing-banxue">
-    <img src="https://raw.githubusercontent.com/ziqingyingyue-bot/ziqingyingyue-bot/main/assets/auto/project-zhixing-banxue.svg" width="100%" alt="行知伴學｜zhixing-banxue。行知伴學 — 面向學習場景的 AI 學習助手。原始碼閉源，此為公開展示：產品特色、介面預覽、演示與執行版下載。技術棧：AI Tutor、Closed Source、Education、Learning Assistant、MySQL、Node.js、Showcase、WeChat Mini Program。狀態：公開展示 · 原始碼閉源。許可：專有軟體（原始碼閉源）。">
+    <img src="https://raw.githubusercontent.com/ziqingyingyue-bot/ziqingyingyue-bot/main/assets/auto/project-zhixing-banxue.svg" width="100%" alt="行知伴學｜zhixing-banxue。行知伴學 — 面向學習場景的 AI 學習助手。原創原始碼公開、禁止商用；微信小程式 + Node.js 全棧，含 AI 答疑、錯題本、書庫與同步邀請。技術棧：JavaScript、AI Tutor、Education、Learning Assistant、MySQL、Node.js、Noncommercial、Open Source。狀態：Release v0.9.7-demo。許可：PolyForm Noncommercial 1.0.0（僅限非商業）。">
   </a>
 </td>
 </tr>
