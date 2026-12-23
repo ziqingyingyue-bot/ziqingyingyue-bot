@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="172" height="52" viewBox="0 0 172 52" role="img" aria-label="檢視專案">
+<defs><linearGradient id="p" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4F8CFF"/><stop offset="1" stop-color="#2563EB"/></linearGradient></defs>
+<rect x="1.25" y="1.25" width="169.5" height="49.5" rx="24.75" fill="url(#p)" stroke="#93C5FD" stroke-opacity=".44" stroke-width="1.25"/>
+<text x="86" y="34" text-anchor="middle" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei','Heiti TC',sans-serif" font-size="24" font-weight="700" letter-spacing="1.2" fill="#FFFFFF">檢視專案</text>
+</svg>

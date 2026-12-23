@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="440" viewBox="0 0 1280 440" role="img" aria-labelledby="bannerTitle bannerDesc">
+<title id="bannerTitle">洛影淵｜GitHub Profile</title>
+<desc id="bannerDesc">深海午夜藍橫幅：左側為洛影淵、宣言「把複雜留給程式，把回聲留給你。」與定位「AI 應用產品化 · Agent 工作流 · 全棧落地」；右側為亮藍色鯨魚、聲波與深海微光。</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="440" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#0B1628"/><stop offset=".54" stop-color="#0D1B32"/><stop offset="1" stop-color="#101E36"/>
+  </linearGradient>
+  <radialGradient id="glowBlue" cx=".5" cy=".5" r=".5">
+    <stop offset="0" stop-color="#2563EB" stop-opacity=".40"/><stop offset=".58" stop-color="#1D4ED8" stop-opacity=".12"/><stop offset="1" stop-color="#1D4ED8" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="glowSky" cx=".5" cy=".5" r=".5">
+    <stop offset="0" stop-color="#38BDF8" stop-opacity=".24"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="titleGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#BFDBFE"/>
+  </linearGradient>
+  <linearGradient id="whaleGrad" x1="860" y1="130" x2="1190" y2="330" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#7DD3FC"/><stop offset=".43" stop-color="#4F8CFF"/><stop offset="1" stop-color="#2563EB"/>
+  </linearGradient>
+  <linearGradient id="finGrad" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#3B82F6"/><stop offset="1" stop-color="#1D4ED8"/>
+  </linearGradient>
+  <linearGradient id="copyGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#4F8CFF"/><stop offset="1" stop-color="#3B82F6"/>
+  </linearGradient>
+  <clipPath id="frame"><rect width="1280" height="440" rx="28"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="1280" height="440" fill="url(#bg)"/>
+  <circle cx="1015" cy="192" r="370" fill="url(#glowBlue)"/>
+  <circle cx="1165" cy="346" r="240" fill="url(#glowSky)"/>
+  <circle cx="128" cy="40" r="250" fill="url(#glowSky)" opacity=".24"/>
+
+  <!-- 深海的細小光點 -->
+  <g fill="#7DD3FC">
+    <circle cx="792" cy="76" r="2.4" opacity=".42"/><circle cx="847" cy="54" r="1.8" opacity=".30"/><circle cx="1166" cy="68" r="2.2" opacity=".40"/><circle cx="1216" cy="118" r="1.7" opacity=".34"/><circle cx="760" cy="148" r="1.6" opacity=".26"/><circle cx="1090" cy="46" r="1.7" opacity=".30"/><circle cx="1244" cy="352" r="2" opacity=".28"/><circle cx="892" cy="404" r="1.8" opacity=".22"/><circle cx="1050" cy="394" r="2.1" opacity=".22"/><circle cx="966" cy="52" r="1.4" opacity=".24"/>
+  </g>
+
+  <!-- 環繞鯨魚的聲波 -->
+  <g fill="none" stroke="#60A5FA" stroke-width="2">
+    <circle cx="965" cy="222" r="156" opacity=".12"/>
+    <circle cx="965" cy="222" r="194" opacity=".085"/>
+    <circle cx="965" cy="222" r="235" opacity=".055"/>
+  </g>
+  <g fill="none" stroke="#7DD3FC" stroke-width="3" stroke-linecap="round" opacity=".46">
+    <path d="M 790 166 A 178 178 0 0 1 825 122"/>
+    <path d="M 775 158 A 210 210 0 0 1 819 106" opacity=".52"/>
+  </g>
+
+  <!-- 海面氣泡 -->
+  <g fill="#60A5FA">
+    <circle cx="794" cy="247" r="4" opacity=".46"/><circle cx="775" cy="272" r="6.5" opacity=".28"/><circle cx="802" cy="292" r="2.8" opacity=".38"/><circle cx="757" cy="226" r="2.4" opacity=".28"/>
+  </g>
+
+  <!-- 鯨魚：以側身剪影游向深海左方 -->
+  <g>
+    <ellipse cx="1014" cy="338" rx="170" ry="17" fill="#2563EB" opacity=".16"/>
+    <path d="M 915 287 C 932 304 964 316 993 329 C 963 326 934 318 915 287 Z" fill="url(#finGrad)" opacity=".96"/>
+    <path d="M 866 210 C 880 162 937 124 1012 120 C 1077 117 1128 143 1172 181 C 1192 164 1219 144 1247 130 C 1241 159 1231 185 1203 201 C 1237 213 1256 239 1264 264 C 1230 251 1201 231 1175 205 C 1131 245 1066 273 990 275 C 934 276 890 252 866 210 Z" fill="url(#whaleGrad)"/>
+    <path d="M 1072 139 C 1090 121 1111 118 1130 137 C 1112 138 1092 146 1078 159 Z" fill="#7DD3FC" opacity=".78"/>
+    <path d="M 877 224 C 905 252 945 261 992 260 C 1054 259 1110 233 1146 207" fill="none" stroke="#DBEAFE" stroke-width="3" stroke-linecap="round" opacity=".30"/>
+    <path d="M 895 231 C 919 254 954 264 1002 263" fill="none" stroke="#DBEAFE" stroke-width="2.2" stroke-linecap="round" opacity=".22"/>
+    <path d="M 884 219 C 904 236 934 243 960 244" fill="none" stroke="#0B1628" stroke-width="3" stroke-linecap="round" opacity=".33"/>
+    <circle cx="928" cy="184" r="6.4" fill="#071120"/>
+    <circle cx="926.2" cy="182.2" r="2.1" fill="#EAF3FF"/>
+    <path d="M 1246 130 C 1240 154 1231 181 1205 199" fill="none" stroke="#BFDBFE" stroke-width="2" stroke-linecap="round" opacity=".38"/>
+  </g>
+
+  <!-- 水面微光 -->
+  <path d="M 0 399 C 220 386 388 408 610 398 C 811 389 1020 377 1280 391 L 1280 440 L 0 440 Z" fill="#091426" opacity=".66"/>
+  <path d="M 0 407 C 230 393 412 416 638 404 C 869 392 1034 388 1280 402" fill="none" stroke="#3B82F6" stroke-width="1.5" opacity=".25"/>
+
+  <!-- 文字區 -->
+  <g>
+    <rect x="84" y="80" width="30" height="3" rx="1.5" fill="url(#copyGrad)"/>
+    <text x="128" y="88" font-family="'JetBrains Mono','Cascadia Mono','SFMono-Regular','Consolas',monospace" font-size="21" font-weight="600" letter-spacing="2.6" fill="#60A5FA">GITHUB PROFILE · @ziqingyingyue-bot</text>
+    <text x="80" y="210" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei','Heiti TC',sans-serif" font-size="106" font-weight="800" letter-spacing="4" fill="url(#titleGrad)">洛影淵</text>
+    <rect x="82" y="240" width="5" height="34" rx="2.5" fill="url(#copyGrad)"/>
+    <text x="103" y="270" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei','Heiti TC',sans-serif" font-size="36" font-weight="500" letter-spacing="1.3" fill="#DCEBFF">把複雜留給程式，把回聲留給你。</text>
+    <text x="84" y="323" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei','Heiti TC',sans-serif" font-size="26" font-weight="500" letter-spacing="1.1" fill="#9FC5F8">AI 應用產品化 <tspan fill="#4F8CFF">·</tspan> Agent 工作流 <tspan fill="#4F8CFF">·</tspan> 全棧落地</text>
+    <g opacity=".72">
+      <rect x="86" y="368" width="4" height="12" rx="2" fill="#3B82F6"/><rect x="96" y="360" width="4" height="20" rx="2" fill="#60A5FA"/><rect x="106" y="352" width="4" height="28" rx="2" fill="#93C5FD"/><rect x="116" y="362" width="4" height="18" rx="2" fill="#60A5FA"/><rect x="126" y="370" width="4" height="10" rx="2" fill="#3B82F6"/><rect x="136" y="356" width="4" height="24" rx="2" fill="#60A5FA"/><rect x="146" y="366" width="4" height="14" rx="2" fill="#3B82F6"/><rect x="156" y="372" width="4" height="8" rx="2" fill="#60A5FA" opacity=".66"/>
+    </g>
+  </g>
+</g>
+</svg>

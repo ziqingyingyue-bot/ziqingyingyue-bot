@@ -1,0 +1,60 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ziqingyingyue-bot/ziqingyingyue-bot/main/assets/banner.svg" width="100%" alt="洛影淵｜GITHUB PROFILE @ziqingyingyue-bot。宣言：把複雜留給程式，把回聲留給你。定位：AI 應用產品化 · Agent 工作流 · 全棧落地。">
+</p>
+
+<p align="center">
+  <a href="#projects"><img src="https://raw.githubusercontent.com/ziqingyingyue-bot/ziqingyingyue-bot/main/assets/pill-projects.svg" width="172" height="52" alt="檢視專案"></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="#contact"><img src="https://raw.githubusercontent.com/ziqingyingyue-bot/ziqingyingyue-bot/main/assets/pill-contact.svg" width="172" height="52" alt="與我聯絡"></a>
+</p>
+
+<a id="projects"></a>
+<h2 align="center">專案</h2>
+<p align="center">從深海出發的兩個作品。</p>
+
+<table align="center" width="100%">
+<tr>
+<td width="50%" align="center" valign="top">
+  <a href="https://github.com/ziqingyingyue-bot/shuzi-lingban">
+    <img src="https://raw.githubusercontent.com/ziqingyingyue-bot/ziqingyingyue-bot/main/assets/project-shuzi-lingban.svg" width="100%" alt="數字靈伴｜shuzi-lingban。不只回覆訊息，而是學著在對話裡好好存在。本地部署、以較高擬人度為目標的 QQ AI 陪伴與群聊互動專案。技術棧：Node.js ≥22.13、ESM、@modelcontextprotocol/sdk、@snowluma/sdk、DeepSeek Harness、OneBot v11、zod、js-yaml。狀態：v0.2.2-rc1。許可：PolyForm Noncommercial 1.0.0（僅限非商業）。">
+  </a>
+</td>
+<td width="50%" align="center" valign="top">
+  <a href="https://github.com/ziqingyingyue-bot/whale-music-desktop">
+    <img src="https://raw.githubusercontent.com/ziqingyingyue-bot/ziqingyingyue-bot/main/assets/project-whale-music-desktop.svg" width="100%" alt="鯨魚音樂 · 桌面版｜whale-music-desktop。把 Android 版鯨魚音樂，完整移植到 Windows 桌面。技術棧：Electron、Node.js、hls.js、Web Audio API、AudioWorklet、PowerShell + WPF、OpenAI-compatible API。狀態：主線 v2.1.0，最新 Release v1.2.0。許可：PolyForm Noncommercial 1.0.0（僅限非商業）。">
+  </a>
+</td>
+</tr>
+</table>
+
+<br>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ziqingyingyue-bot/ziqingyingyue-bot/main/assets/skills.svg" width="100%" alt="技能與技術棧。從介面到模型，每一層都親手落地。Frontend：JavaScript、HTML5、CSS、Electron、Web Audio API、AudioWorklet、hls.js。Backend：Node.js ≥22.13、ESM、SnowLuma、@snowluma/sdk、OneBot v11。AI &amp; Agent：DeepSeek Harness、OpenAI-compatible API、@modelcontextprotocol/sdk、@snowluma/mcp、@deepseek-ai/dsh-host-apiproxy。Tooling：PowerShell、WPF、zod、js-yaml、esbuild、@electron/asar、Git / GitHub。">
+</p>
+
+<a id="contact"></a>
+<h2 align="center">聯繫與足跡</h2>
+<p align="center">在深海之外，也留一條回聲的航線。</p>
+
+<p align="center">
+  <a href="https://github.com/ziqingyingyue-bot">
+    <img src="https://img.shields.io/badge/GitHub-ziqingyingyue--bot-4F8CFF?style=for-the-badge&logo=github&logoColor=white&labelColor=0B1628" alt="GitHub：ziqingyingyue-bot">
+  </a>
+</p>
+
+<p align="center">
+  聯絡信箱：<code>{{CONTACT_EMAIL}}</code>
+  &nbsp;·&nbsp;
+  其他社交／部落格：<code>{{CONTACT_SOCIAL}}</code>
+</p>
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ziqingyingyue-bot&locale=zh-tw&show_icons=true&include_all_commits=false&count_private=false&hide_rank=true&bg_color=0B1628&title_color=4F8CFF&icon_color=3B82F6&text_color=C9D8F0&border_color=1B3358&border_radius=20" alt="GitHub 數據徽章：由 GitHub Readme Stats 依帳號動態生成">
+  &nbsp;&nbsp;
+  <img height="170" src="https://streak-stats.demolab.com?user=ziqingyingyue-bot&hide_total_contributions=false&hide_current_streak=false&hide_longest_streak=false&background=0B1628&border=1B3358&stroke=1B3358&ring=4F8CFF&fire=60A5FA&currStreakNum=EAF3FF&sideNums=EAF3FF&currStreakLabel=93C5FD&sideLabels=C9D8F0&dates=7A93B8&border_radius=20" alt="GitHub 連續貢獻徽章：由 Streak Stats 依帳號動態生成">
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ziqingyingyue-bot/ziqingyingyue-bot/main/assets/status-bar.svg" width="100%" alt="狀態列：把想法鍛造成能用的作品，讓回聲留在深海裡。洛影淵 · Deep-Sea Forge。">
+</p>
