@@ -190,6 +190,7 @@ const TOPIC_LABELS = new Map(Object.entries({
   mmd: 'MMD', pmx: 'PMX', vmd: 'VMD', webgl: 'WebGL', '3d': '3D', threejs: 'three.js',
   haut: 'HAUT', autologin: 'Auto Login', tkinter: 'Tkinter', 'campus-network': 'Campus Network',
   'wechat-miniprogram': 'WeChat Mini Program', 'wechat-pay': 'WeChat Pay', dsh: 'DSH', cordis: 'Cordis',
+  'ai-tutor': 'AI Tutor', 'closed-source': 'Closed Source', showcase: 'Showcase',
 }));
 
 const LANGUAGE_LABELS = new Map(Object.entries({
@@ -284,6 +285,8 @@ async function buildAutoProject(repo) {
   else if (archived) status = '已封存';
   else if (tag) status = `Release ${tag}`;
   else status = '公開原始碼';
+  const statusOverride = config.statusOverrides && config.statusOverrides[repo.name];
+  if (typeof statusOverride === 'string' && statusOverride.trim()) status = statusOverride.trim();
 
   const title = deriveTitle(repo);
   const tagline = normalizeDescription(repo);

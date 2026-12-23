@@ -17,6 +17,10 @@
     }
   ],
   "licenseOverrides": {
-    "dsh-kali": "PolyForm Noncommercial 1.0.0（僅限非商業）"
+    "dsh-kali": "PolyForm Noncommercial 1.0.0（僅限非商業）",
+    "zhixing-banxue": "專有軟體（原始碼閉源）"
+  },
+  "statusOverrides": {
+    "zhixing-banxue": "公開展示 · 原始碼閉源"
   }
 }

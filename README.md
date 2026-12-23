@@ -11,7 +11,7 @@
 <!-- PROJECTS:START -->
 <a id="projects"></a>
 <h2 align="center">專案</h2>
-<p align="center">從深海出發的五個作品。</p>
+<p align="center">從深海出發的六個作品。</p>
 
 <table align="center" width="100%">
 <tr>
@@ -39,13 +39,16 @@
 </td>
 </tr>
 <tr>
-<td width="25%"></td>
 <td width="50%" align="center" valign="top">
   <a href="https://github.com/ziqingyingyue-bot/dsh-kali">
     <img src="https://raw.githubusercontent.com/ziqingyingyue-bot/ziqingyingyue-bot/main/assets/auto/project-dsh-kali.svg" width="100%" alt="dsh-kali｜dsh-kali。dsh-kali — 把 DeepSeek Harness 搬到 Kali Linux 的移植包：Electron 桌面殼、CLI/Web、MCP 文獻與 QQ 橋接、Cordis 外掛。技術棧：JavaScript、Cordis、DeepSeek Harness、DSH、Electron、Kali Linux、Linux、MCP。狀態：公開原始碼。許可：PolyForm Noncommercial 1.0.0（僅限非商業）。">
   </a>
 </td>
-<td width="25%"></td>
+<td width="50%" align="center" valign="top">
+  <a href="https://github.com/ziqingyingyue-bot/zhixing-banxue">
+    <img src="https://raw.githubusercontent.com/ziqingyingyue-bot/ziqingyingyue-bot/main/assets/auto/project-zhixing-banxue.svg" width="100%" alt="行知伴學｜zhixing-banxue。行知伴學 — 面向學習場景的 AI 學習助手。原始碼閉源，此為公開展示：產品特色、介面預覽、演示與執行版下載。技術棧：AI Tutor、Closed Source、Education、Learning Assistant、MySQL、Node.js、Showcase、WeChat Mini Program。狀態：公開展示 · 原始碼閉源。許可：專有軟體（原始碼閉源）。">
+  </a>
+</td>
 </tr>
 </table>
 <!-- PROJECTS:END -->
