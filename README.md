@@ -44,7 +44,7 @@
 </p>
 
 <p align="center">
-  聯絡信箱：<code>{{CONTACT_EMAIL}}</code>
+  聯絡信箱：<code>ziqingyingyue@gmail.com{/code>
   &nbsp;·&nbsp;
   其他社交／部落格：<code>{{CONTACT_SOCIAL}}</code>
 </p>
