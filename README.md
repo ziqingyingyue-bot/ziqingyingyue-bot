@@ -41,12 +41,16 @@
   <a href="https://github.com/ziqingyingyue-bot">
     <img src="https://img.shields.io/badge/GitHub-ziqingyingyue--bot-4F8CFF?style=for-the-badge&logo=github&logoColor=white&labelColor=0B1628" alt="GitHub：ziqingyingyue-bot">
   </a>
+  &nbsp;&nbsp;
+  <a href="mailto:ziqingyingyue@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-ziqingyingyue%40gmail.com-3B82F6?style=for-the-badge&labelColor=0B1628" alt="電子郵件：ziqingyingyue@gmail.com">
+  </a>
 </p>
 
 <p align="center">
-  聯絡信箱：<code>ziqingyingyue@gmail.com</code>
+  聯絡信箱：<a href="mailto:ziqingyingyue@gmail.com">ziqingyingyue@gmail.com</a>
   &nbsp;·&nbsp;
-  其他社交／部落格：<code>{{CONTACT_SOCIAL}}</code>
+  其他社交／部落格：<a href="mailto:3762771790@qq.com">3762771790@qq.com</a>
 </p>
 
 <p align="center">
