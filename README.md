@@ -88,3 +88,7 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/ziqingyingyue-bot/ziqingyingyue-bot/main/assets/status-bar.svg" width="100%" alt="狀態列：把想法鍛造成能用的作品，讓回聲留在深海裡。洛影淵 · Deep-Sea Forge。">
 </p>
+
+<p align="center">
+  <sub>主頁所用開源服務與工具：<a href="https://shields.io/">Shields.io</a> · <a href="https://github.com/anuraghazra/github-readme-stats">GitHub Readme Stats</a> · <a href="https://github.com/DenverCoder1/github-readme-streak-stats">Streak Stats</a> · <a href="https://github.com/nk2028/opencc-js">OpenCC</a>　謝意與完整連結見 <a href="ACKNOWLEDGEMENTS.md">ACKNOWLEDGEMENTS.md</a></sub>
+</p>
