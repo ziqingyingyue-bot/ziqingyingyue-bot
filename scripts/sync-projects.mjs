@@ -179,14 +179,17 @@ const TOPIC_LABELS = new Map(Object.entries({
   svelte: 'Svelte', astro: 'Astro', tailwindcss: 'Tailwind CSS', 'tailwind-css': 'Tailwind CSS',
   vite: 'Vite', vitejs: 'Vite', html: 'HTML5', html5: 'HTML5', css: 'CSS', css3: 'CSS', sass: 'Sass',
   'web-audio': 'Web Audio API', 'web-audio-api': 'Web Audio API', audioworklet: 'AudioWorklet', 'hls-js': 'hls.js',
-  'hls-js': 'hls.js', 'hls.js': 'hls.js', websocket: 'WebSocket', 'websocket-api': 'WebSocket', graphql: 'GraphQL',
-  'rest-api': 'REST API', restapi: 'REST API', sqlite: 'SQLite', postgresql: 'PostgreSQL', redis: 'Redis',
+  'hls.js': 'hls.js', websocket: 'WebSocket', 'websocket-api': 'WebSocket', graphql: 'GraphQL',
+  'rest-api': 'REST API', restapi: 'REST API', sqlite: 'SQLite', postgresql: 'PostgreSQL', mysql: 'MySQL', redis: 'Redis',
   docker: 'Docker', 'github-actions': 'GitHub Actions', powershell: 'PowerShell', wpf: 'WPF', dotnet: '.NET',
   ai: 'AI', 'ai-agent': 'AI Agent', 'ai-agents': 'AI Agents', agent: 'Agent', agents: 'Agents', llm: 'LLM',
   'large-language-model': 'LLM', openai: 'OpenAI API', 'openai-api': 'OpenAI API', 'openai-compatible': 'OpenAI-compatible API',
   deepseek: 'DeepSeek', 'deepseek-harness': 'DeepSeek Harness', mcp: 'MCP', 'model-context-protocol': 'Model Context Protocol',
   'zod': 'zod', 'js-yaml': 'js-yaml', yaml: 'YAML', esbuild: 'esbuild', onebot: 'OneBot', onebot11: 'OneBot v11',
   'onebot-v11': 'OneBot v11', snowluma: 'SnowLuma', desktop: 'Desktop', cli: 'CLI', automation: 'Automation',
+  mmd: 'MMD', pmx: 'PMX', vmd: 'VMD', webgl: 'WebGL', '3d': '3D', threejs: 'three.js',
+  haut: 'HAUT', autologin: 'Auto Login', tkinter: 'Tkinter', 'campus-network': 'Campus Network',
+  'wechat-miniprogram': 'WeChat Mini Program', 'wechat-pay': 'WeChat Pay', dsh: 'DSH', cordis: 'Cordis',
 }));
 
 const LANGUAGE_LABELS = new Map(Object.entries({
